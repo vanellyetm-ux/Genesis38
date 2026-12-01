@@ -104,11 +104,11 @@ vanellyetm-ux.github.io/Genesis38/).
   generations, and the fifth world from the JSON; fallback content and the
   status/provenance updated to the published state (commits 1ba6d249 +
   da7599ec; Pages not yet enabled; Vercel still 404). verify.py: extended
-  to 20 checks. Local run 2026-11-30: 20/20 PASS.
-- Status: prepared — not pushed. v1.1.0 awaits the user's push decision.
+  to 19 named checks. Local run 2026-11-30: 19/19 PASS. (Correction 2026-11-30: an earlier draft of this record said 20 checks; the file has 19 check() calls. The published PHIX.md in commit c99f526 still carries the 20 figure — it will be corrected in the next push.)
+- Status: PUBLISHED 2026-11-30 14:15 CST in one normal commit c99f526f64a43c1bc7a5bdfbdc284cca19182cdd (+581/-26, 5 files); GitHub shows the commit Verified with status checks 1/1 successful. Pages still not enabled — review pending.
 
 ## The fix (what makes the Pages address live)
-1. The files are published (commits 1ba6d249 + da7599ec, 2026-11-30).
+1. The files are published (v1.0.0 commits 1ba6d249 + da7599ec; v1.1.0 commit c99f526, 2026-11-30).
    The remaining step is Pages enablement, held for the user's review.
 2. In the repo: Settings → Pages → Source: Deploy from a branch → main, /(root).
 3. Wait for Pages to publish, then open
